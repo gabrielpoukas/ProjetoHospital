@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital LifeVida - Cuidando de Você</title>
+    <link rel="stylesheet" href="style.css">   
+    
+    
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-heartbeat"></i> 
+                <h1>LifeVida</h1>
+            </div>
+            
+            <nav class="main-nav">
+                <button class="menu-toggle" aria-label="Abrir Menu">☰</button>
+                <ul class="nav-list">
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#agendamento">Agendar Consulta</a></li>
+                    <li><a href="#localizacao">Localização</a></li>
+                    <li><a href="#horarios">Horários</a></li>
+                    <li><a href="#convenios">Convênios</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Sua Saúde, Nossa Prioridade</h2>
+                <p>No Hospital LifeVida, combinamos tecnologia de ponta com o cuidado humano para oferecer o melhor atendimento para você e sua família.</p>
+                <a href="#agendamento" class="btn btn-primary">Agende sua Consulta Agora</a>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <section id="agendamento" class="section-padding">
+            <div class="container">
+                <h2 class="section-title">Marcar Consulta</h2>
+                <p class="section-subtitle">Preencha o formulário abaixo para solicitar seu agendamento. Entraremos em contato para confirmar.</p>
+                <form id="form-agendamento" class="appointment-form">
+                    <div class="form-group">
+                        <label for="nome">Nome Completo:</label>
+                        <input type="text" id="nome" placeholder="Seu nome completo" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="especialidade">Especialidade Desejada:</label>
+                        <select id="especialidade" required>
+                            <option value="">Selecione a Especialidade...</option>
+                            <option value="cardiologia">Cardiologia</option>
+                            <option value="dermatologia">Dermatologia</option>
+                            <option value="ortopedia">Ortopedia</option>
+                            <option value="pediatria">Pediatria</option>
+                            <option value="ginecologia">Ginecologia e Obstetrícia</option>
+                            <option value="neurologia">Neurologia</option>
+                            <option value="oftalmologia">Oftalmologia</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="data">Data Preferencial:</label>
+                        <input type="date" id="data" required>
+                    </div>
+
+                    <button type="submit" class="btn btn-secondary">Solicitar Agendamento</button>
+                </form>
+                <p id="mensagem-agendamento" class="message success" style="display:none;"></p>
+            </div>
+        </section>
+
+        <section id="localizacao" class="section-padding bg-light">
+            <div class="container">
+                <h2 class="section-title">Nossa Localização</h2>
+                <p class="section-subtitle">Visite-nos ou entre em contato. Estamos aqui para ajudar.</p>
+                <div class="location-content">
+                    <div class="address-info">
+                        <h3>Hospital LifeVida</h3>
+                        <p>Rua das Flores, 1800 - Bairro Central</p>
+                        <p>Belo Horizonte/MG - CEP: 30130-100</p>
+                        <p>Telefone: <a href="tel:+553133334444">(31) 3333-4444</a></p>
+                        <p>Email: <a href="mailto:contato@lifevida.com.br">contato@lifevida.com.br</a></p>
+                    </div>
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3751.4878077555197!2d-43.93922718465034!3d-19.91494668661623!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa6998d9e2b1f8f%3A0x8f7d9e1b2f7c6d9e!2sPra%C3%A7a%20da%20Liberdade!5e0!3m2!1spt-BR!2sbr!4v1678901234567!5m2!1spt-BR!2sbr" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="horarios" class="section-padding">
+            <div class="container">
+                <h2 class="section-title">Horários de Atendimento</h2>
+                <p class="section-subtitle">Nossa equipe está disponível para atendê-lo nos seguintes horários:</p>
+                <div class="horarios-grid">
+                    <div class="horario-card">
+                        <h3>Consultas e Ambulatório</h3>
+                        <p>Segunda a Sexta:</p>
+                        <p><strong>07:00h às 19:00h</strong></p>
+                    </div>
+                    <div class="horario-card">
+                        <h3>Exames e Diagnóstico</h3>
+                        <p>Segunda a Sábado:</p>
+                        <p><strong>06:30h às 14:00h</strong></p>
+                    </div>
+                    <div class="horario-card emergency">
+                        <h3>Pronto Atendimento e Emergência</h3>
+                        <p>Disponível:</p>
+                        <p><strong>24 horas, todos os dias</strong></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="convenios" class="section-padding bg-light">
+            <div class="container">
+                <h2 class="section-title">Convênios Atendidos</h2>
+                <p class="section-subtitle">Trabalhamos com os principais planos de saúde para garantir seu acesso ao melhor tratamento.</p>
+                <div class="convenios-grid">
+                    <div class="convenio-logo-wrapper">
+                        <img src="./imghospital/bradesco.png" alt="Logo Bradesco Saúde">
+                    </div>
+                    <div class="convenio-logo-wrapper">
+                        <img src="./imghospital/hapvida.png" alt="Logo Hapvida">
+                    </div>
+                    <div class="convenio-logo-wrapper">
+                        <img src="./imghospital/sulamerica.png" alt="Logo SulAmérica Saúde">
+                    </div>
+                    <div class="convenio-logo-wrapper">
+                        <img src="./imghospital/cassi.png" alt="Logo CASSI">
+                    </div>
+                    <div class="convenio-logo-wrapper">
+                        <img src="./imghospital/economus.png" alt="Logo Economus">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="section-padding">
+            <div class="container">
+                <h2 class="section-title">Fale Conosco</h2>
+                <p class="section-subtitle">Tem alguma dúvida? Entre em contato e nossa equipe terá prazer em ajudar.</p>
+                <p class="contact-info">Telefone: <a href="tel:+553133334444">(31) 3333-4444</a></p>
+                <p class="contact-info">Email: <a href="mailto:contato@lifevida.com.br">contato@lifevida.com.br</a></p>
+                 <a href="https://wa.me/553133334444" class="btn btn-whatsapp" target="_blank">Atendimento via WhatsApp</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>© 2025 Hospital LifeVida. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
